@@ -1,18 +1,24 @@
-<div align="center">
-
-<img src="banner.jpg" alt="See you space cowboy..." width="100%">
-
-<p><i>"Whatever happens, happens."</i></p>
-
-</div>
-
-## Hey, I'm Havn
+## Hey, I'm Harshavardhan
 
 <img src="surf.gif" alt="Surfing a barrel" width="200" align="right">
 
-AI engineer (class of 2026) at **Nunnari Labs**, Coimbatore.
+Give me something I barely know, and I'll learn it by building it.
 
-I'm the guy whose interests change every few months. Startups, edge AI, agents, open source, surfing. I&nbsp;go all in, then something new catches my eye.
+So far that has meant:
+
+- a supermarket startup: a paying client with 30,000+ products, and about 15 hours of manual work saved every week
+- a voice assistant on a phone with no internet, which starts speaking in about 320 ms
+- a vision model cut from 800 MB to 17 MB, running at 78 ms a frame
+- [agent-lineup](https://github.com/HARSHAVARDHAN-RAJU5/agent-lineup), a tool on PyPI that flags risky changes made by coding agents
+- the [MCP server setup](https://github.com/moorcheh-ai/memanto/pull/2107) for memanto, so Claude Code, Codex and Cursor can use its memory
+
+Different problems, same habit: start, ship, fix what breaks.
+
+Away from the keyboard it's space and aircraft.
+
+Looking for my next thing to build, as an AI engineer in Bengaluru.
+
+AI engineer (class of 2026) at **Nunnari Labs**, Coimbatore.
 
 Right now it's AI agents and reading other people's code, and honestly, I'm loving it.
 
@@ -31,6 +37,13 @@ I dream at 1M-user scale, then remind myself to just ship the small thing first.
 
 - [How LiteLLM is moving to Rust, one route at a time](https://www.linkedin.com/posts/harshavardhan-r-_litellm-the-open-source-gateway-a-lot-of-share-7522016356255301632-pPm3/), Oct 2026
 
+<div align="center">
+
+<img src="banner.jpg" alt="See you space cowboy..." width="100%">
+
+<p><i>"Whatever happens, happens."</i></p>
+
+</div>
 
 <div align="center">
 
