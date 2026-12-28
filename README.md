@@ -18,7 +18,7 @@ Away from the keyboard it's space and aircraft.
 
 Looking for my next thing to build, as an AI engineer in Bengaluru.
 
-AI engineer (class of 2026) at **Nunnari Labs**, Coimbatore.
+AI engineer at **Nunnari Labs**, Coimbatore.
 
 Right now it's AI agents and reading other people's code, and honestly, I'm loving it.
 
@@ -27,7 +27,7 @@ I dream at 1M-user scale, then remind myself to just ship the small thing first.
 
 <img src="assets/bounties.svg" alt="Bounties on the board" width="100%">
 
-- **[Orchestara](https://github.com/HARSHAVARDHAN-RAJU5/orchestara)**: invoice processing as a 14-stage state machine. LLMs are workers, not decision makers. Published at IJSART.
+- **[Orchestara](https://github.com/HARSHAVARDHAN-RAJU5/orchestara)**: AI reads the invoices, code checks them, a person approves. Every step is logged. An earlier version was published in IJSART.
 
 
 <img src="assets/teardowns.svg" alt="Teardowns" width="100%">
