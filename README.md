@@ -27,7 +27,7 @@ I dream at 1M-user scale, then remind myself to just ship the small thing first.
 
 <img src="assets/bounties.svg" alt="Bounties on the board" width="100%">
 
-- **[Orchestara](https://github.com/HARSHAVARDHAN-RAJU5/ap-state-orchestara)**: invoice processing as a 14-stage state machine. LLMs are workers, not decision makers. Published at IJSART.
+- **[Orchestara](https://github.com/HARSHAVARDHAN-RAJU5/orchestara)**: invoice processing as a 14-stage state machine. LLMs are workers, not decision makers. Published at IJSART.
 
 
 <img src="assets/teardowns.svg" alt="Teardowns" width="100%">
